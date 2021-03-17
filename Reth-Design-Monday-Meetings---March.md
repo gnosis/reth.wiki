@@ -7,5 +7,5 @@ In no particular order:
 - Problems we are trying to avoid.
 - Lessons learned from OE.
 - Do we want to support legacy transitions or start with a new canvas?
-- Open disucussion
+- Open discussion.
 
