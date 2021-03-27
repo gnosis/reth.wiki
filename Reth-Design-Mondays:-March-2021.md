@@ -1,3 +1,7 @@
+# March 27th 2021:
+
+- RFC for an architecture proposal: https://github.com/gnosis/oe4/tree/master/crates/runtime
+
 # March 22nd 2021:
 
 In no particular order:
